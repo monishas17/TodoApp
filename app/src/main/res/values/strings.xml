@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My To-Do List</string>
+    <string name="add_task">Add Task</string>
+    <string name="task_hint">Enter your task here…</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="no_tasks">No tasks yet!\nTap + to add one.</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="task_added">Task added!</string>
+    <string name="enter_task">Please enter a task</string>
+    <string name="new_task">New Task</string>
+    <string name="delete">Delete</string>
+</resources>
